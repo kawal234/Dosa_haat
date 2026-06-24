@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dosa Haat | Crisp. Golden. Unforgettable.</title>
+  <meta name="description" content="Dosa Haat serves authentic, artisanal South Indian soul food. Experience crispy masala dosas, fresh chutneys, and cozy dining.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Custom Mouse Cursor -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-trail" id="cursor-trail"></div>
+
+  <!-- Global 3D Background -->
+  <div id="threejs-canvas-container">
+    <canvas id="three-canvas"></canvas>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-container">
+      <div class="navbar-brand">
+        <a href="#" class="logo">
+          <span class="logo-line">Dosa</span>
+          <span class="logo-line logo-accent">Haat</span>
+        </a>
+      </div>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#menu" class="nav-link">MENU</a>
+        <a href="#story" class="nav-link">STORY</a>
+        <a href="#reviews" class="nav-link">REVIEWS</a>
+        <a href="#reserve" class="nav-link">RESERVE</a>
+        <a href="#visit" class="nav-link">VISIT</a>
+      </nav>
+      
+      <div class="navbar-actions">
+        <a href="#reserve" class="btn btn-nav-cta">
+          <span class="btn-main">BOOK A</span>
+          <span class="btn-sub">TABLE</span>
+        </a>
+      </div>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <nav class="drawer-nav">
+      <a href="#menu" class="drawer-link">MENU</a>
+      <a href="#story" class="drawer-link">STORY</a>
+      <a href="#reviews" class="drawer-link">REVIEWS</a>
+      <a href="#reserve" class="drawer-link">RESERVE</a>
+      <a href="#visit" class="drawer-link">VISIT</a>
+      <a href="#reserve" class="btn btn-drawer-cta">BOOK A TABLE</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-container">
+        <div class="hero-content">
+          <span class="hero-subtitle scroll-reveal">ARTISANAL · SOUTH INDIAN</span>
+          <h1 class="hero-title">
+            <div class="text-mask"><span class="line-white hero-text-line">Crisp.</span></div>
+            <div class="text-mask"><span class="line-gold hero-text-line">Golden.</span></div>
+            <div class="text-mask"><span class="line-white hero-text-line">Unforgettable.</span></div>
+          </h1>
+          <p class="hero-text scroll-reveal">
+            South Indian soul food, served with the warmth of local spices. Every dosa folded by hand, every chutney made from scratch.
+          </p>
+          <div class="hero-actions scroll-reveal">
+            <a href="#menu" class="btn btn-outline">VIEW MENU</a>
+            <a href="#visit" class="btn btn-solid-gold">ORDER ONLINE</a>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="stats-container">
+        <div class="stat-card scroll-reveal">
+          <div class="stat-value" data-target="392">0</div>
+          <div class="stat-label">DOSAS SERVED YESTERDAY</div>
+        </div>
+        <div class="stat-card scroll-reveal">
+          <div class="stat-value" data-target="200">&#8377;0</div>
+          <div class="stat-label">AVERAGE COST FOR TWO</div>
+        </div>
+        <div class="stat-card scroll-reveal">
+          <div class="stat-value-text">9am</div>
+          <div class="stat-label">OPEN DAILY TILL 11PM</div>
+        </div>
+        <div class="stat-card scroll-reveal">
+          <div class="stat-value" data-target="100">0%</div>
+          <div class="stat-label">VEGETARIAN KITCHEN</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+      <div class="menu-container">
+        <div class="menu-header scroll-reveal">
+          <div>
+            <span class="section-subtitle">WHAT WE SERVE</span>
+            <h2 class="section-title">The dosas people keep coming back for</h2>
+          </div>
+          <a href="#menu" class="btn-text">SEE FULL MENU &rarr;</a>
+        </div>
+        
+        <div class="menu-grid">
+          <!-- Featured Large Card -->
+          <div class="menu-featured-card scroll-reveal">
+            <span class="item-tag">BEST SELLER · SIGNATURE</span>
+            <h3 class="item-title">Classic Masala Dosa</h3>
+            <p class="item-description">
+              Our signature golden-brown crepe with spiced potato filling. Served with coconut chutney and sambar. The flavor people drive miles for.
+            </p>
+            <div class="featured-footer">
+              <span class="item-price">&#8377;175 - 185</span>
+              <a href="#visit" class="btn-order">ORDER &rarr;</a>
+            </div>
+          </div>
+          
+          <!-- Smaller Cards Grid -->
+          <div class="menu-sub-grid">
+            <div class="menu-card scroll-reveal">
+              <div>
+                <span class="item-tag">FINE INGREDIENTS</span>
+                <h3 class="item-title">Cheese Dosa</h3>
+                <p class="item-description">
+                  Melted gooey goodness inside a warm, crispy crepe. Served hot.
+                </p>
+              </div>
+              <span class="item-price">&#8377;190 - 200</span>
+            </div>
+            
+            <div class="menu-card scroll-reveal">
+              <div>
+                <span class="item-tag">STREET FOOD SPECIAL</span>
+                <h3 class="item-title">Butter Pav Bhaji</h3>
+                <p class="item-description">
+                  Spiced vegetable mash, buttery buns, served piping hot with fresh onions.
+                </p>
+              </div>
+              <span class="item-price">&#8377;120 - 130</span>
+            </div>
+            
+            <div class="menu-card scroll-reveal">
+              <div>
+                <span class="item-tag">WOK & FLAVORS</span>
+                <h3 class="item-title">Mushroom Fried Rice</h3>
+                <p class="item-description">
+                  Fragrant, earthy wok-tossed rice with stir-fried mushrooms and delicate seasoning.
+                </p>
+              </div>
+              <span class="item-price">&#8377;185 - 200</span>
+            </div>
+            
+            <div class="menu-card scroll-reveal">
+              <div>
+                <span class="item-tag">KIDS FAVORITE</span>
+                <h3 class="item-title">Plain Dosa</h3>
+                <p class="item-description">
+                  Crispy, golden, simple. Perfect with sambar and mild coconut chutney.
+                </p>
+              </div>
+              <span class="item-price">&#8377;110 - 120</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="story-section" id="story">
+      <div class="story-container">
+        <div class="story-content scroll-reveal">
+          <span class="section-subtitle">OUR STORY</span>
+          <h2 class="section-title">A little corner, <br><em>a lot of love.</em></h2>
+          <p class="story-text">
+            Tucked inside Goswami Apartment on Mother Teresa Road, Dosa Haat started with a simple belief: that vegetarian food, made with care, can stop you in your tracks.
+          </p>
+          <p class="story-text">
+            The ambiance is cozy, the service is warm, and the chutney — our guests say — is reason enough to return.
+          </p>
+        </div>
+        
+        <div class="story-features scroll-reveal">
+          <div class="feature-item">
+            <span class="feature-bullet">&#9670;</span>
+            <div class="feature-text">
+              <h4>Cozy, decorative ambiance</h4>
+              <p>A warm space designed for families, couples, and lonely souls.</p>
+            </div>
+          </div>
+          
+          <div class="feature-item">
+            <span class="feature-bullet">&#9670;</span>
+            <div class="feature-text">
+              <h4>Quick and attentive service</h4>
+              <p>Even the warmest cup of filter coffee is served when you need it.</p>
+            </div>
+          </div>
+          
+          <div class="feature-item">
+            <span class="feature-bullet">&#9670;</span>
+            <div class="feature-text">
+              <h4>Kids' menu available</h4>
+              <p>Mild, familiar dishes for young diners, always fresh.</p>
+            </div>
+          </div>
+          
+          <div class="feature-item">
+            <span class="feature-bullet">&#9670;</span>
+            <div class="feature-text">
+              <h4>Reservations recommended</h4>
+              <p>Especially for evenings and weekends, ensuring your table is ready.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section" id="reviews">
+      <div class="reviews-container">
+        <span class="section-subtitle scroll-reveal text-center">WHAT PEOPLE SAY</span>
+        <h2 class="section-title scroll-reveal text-center">Straight from <br><em>our guests</em></h2>
+        
+        <div class="reviews-grid">
+          <!-- Google Rating Card -->
+          <div class="review-stat-card scroll-reveal">
+            <div class="big-rating">4.3</div>
+            <div class="rating-sub">OUT OF 5 STARS REVIEWS</div>
+            <div class="stars">
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star half">&#9733;</span>
+            </div>
+            <p class="google-disclaimer">Based on Google reviews across Varanasi and regional local searches.</p>
+          </div>
+          
+          <!-- Quote 1 -->
+          <div class="review-card scroll-reveal">
+            <div class="stars">
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+            </div>
+            <blockquote class="review-quote">
+              "Food quality is extremely good, as well as the service and behavior of the staff."
+            </blockquote>
+            <cite class="review-author">GOOGLE REVIEWER</cite>
+          </div>
+          
+          <!-- Quote 2 -->
+          <div class="review-card scroll-reveal">
+            <div class="stars">
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+              <span class="star">&#9733;</span>
+            </div>
+            <blockquote class="review-quote">
+              "The masala dosa and filter coffee are absolutely delicious. Cleanliness is tops, and the staff is very polite. Highly recommended!"
+            </blockquote>
+            <cite class="review-author">GOOGLE REVIEWER</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation-section" id="reserve">
+      <div class="reservation-container">
+        <div class="reservation-header scroll-reveal">
+          <span class="section-subtitle text-center">RESERVATIONS</span>
+          <h2 class="section-title text-center">Secure a table</h2>
+          <p class="reservation-lead text-center">Please select your details below to secure your dining experience.</p>
+        </div>
+        
+        <form class="reservation-form scroll-reveal" id="reservation-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="res-guests">GUESTS</label>
+              <select id="res-guests" required>
+                <option value="2">2 People</option>
+                <option value="1">1 Person</option>
+                <option value="3">3 People</option>
+                <option value="4">4 People</option>
+                <option value="5">5 People</option>
+                <option value="6">6+ People</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="res-date">DATE</label>
+              <input type="date" id="res-date" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="res-time">TIME</label>
+              <select id="res-time" required>
+                <option value="19:00">7:00 pm</option>
+                <option value="09:30">9:30 am</option>
+                <option value="12:00">12:00 pm</option>
+                <option value="13:30">1:30 pm</option>
+                <option value="18:00">6:00 pm</option>
+                <option value="20:30">8:30 pm</option>
+                <option value="21:30">9:30 pm</option>
+              </select>
+            </div>
+            
+            <div class="form-group form-button-group">
+              <button type="submit" class="btn btn-outline-gold btn-reserve">BOOK NOW</button>
+            </div>
+          </div>
+        </form>
+        
+        <div class="reservation-success" id="reservation-success">
+          <svg class="success-icon" viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <h3>Reservation Confirmed</h3>
+          <p>We look forward to serving you. A confirmation SMS has been dispatched.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit Section -->
+    <section class="visit-section" id="visit">
+      <div class="visit-container">
+        <!-- Call Box (Gold Accent) -->
+        <div class="visit-call-box scroll-reveal">
+          <span class="visit-subtitle">OPEN NOW ASWELL</span>
+          <h2 class="visit-title">We're easy to find.</h2>
+          <p class="visit-para">
+            "Reservations are recommended — evenings fill up faster than a dosa on a busy tava."
+          </p>
+          <a href="tel:07718182628" class="btn btn-dark-cta">
+            <span class="btn-action">CALL TO RESERVE</span>
+            <span class="btn-num">077181 82628</span>
+          </a>
+        </div>
+        
+        <!-- Details Box -->
+        <div class="visit-details-box scroll-reveal">
+          <span class="details-label">DETAILS</span>
+          
+          <div class="details-list">
+            <div class="details-item">
+              <span class="item-label">ADDRESS</span>
+              <p class="item-value">Goswami Apartment, Mother Teresa Rd, Chaldanga, Asansol, WB 713304</p>
+            </div>
+            
+            <div class="details-item">
+              <span class="item-label">HOURS</span>
+              <p class="item-value">Daily - 9:00 am &ndash; 11:00 pm</p>
+            </div>
+            
+            <div class="details-item">
+              <span class="item-label">PHONE</span>
+              <p class="item-value">077181 82628</p>
+            </div>
+            
+
+            <div class="details-item">
+              <span class="item-label">TAGS</span>
+              <p class="item-value text-accent">South Indian &middot; Vegetarian &middot; Kids-Friendly</p>
+            </div>
+          </div>
+          
+          <a href="https://www.google.com/maps/place/Dosa+Haat/@23.6889571,85.7390186,9z/data=!4m10!1m2!2m1!1sdosa+haat!3m6!1s0x39f71f805b35693d:0x51b5e59717ee2269!8m2!3d23.6889571!4d86.958501!15sCglkb3NhIGhhYXRaCyIJZG9zYSBoYWF0kgEVdmVnZXRhcmlhbl9yZXN0YXVyYW504AEA!16s%2Fg%2F11vb4661l2?entry=ttu" target="_blank" rel="noopener" class="btn btn-outline-white btn-directions">
+            <svg class="icon-compass" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+            </svg>
+            GET DIRECTIONS
+          </a>
+        </div>
+        
+        <!-- Map Box -->
+        <div class="visit-map-box scroll-reveal">
+          <iframe 
+            src="https://maps.google.com/maps?q=Dosa%20Haat%2C%20Goswami%20Apartment%2C%20Mother%20Teresa%20Rd%2C%20Chaldanga%2C%20Asansol%2C%20West%20Bengal%20713304&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">Dosa Haat</div>
+      <div class="footer-copyright">&copy; 2026 DOSA HAAT. ALL RIGHTS RESERVED.</div>
+      <div class="footer-links">
+        <a href="#menu">MENU</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener">INSTAGRAM</a>
+        <a href="http://dosahaat.com">DOSAHAAT.COM</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script type="module" src="three-scene.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
